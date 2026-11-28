@@ -1,0 +1,19 @@
+# 数据集
+dataset/
+*.jpg
+*.png
+*.jpeg
+
+# 模型权重
+*.pt
+*.pth
+
+# 日志、缓存
+runs/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# 本地虚拟环境
+venv/
+.env
