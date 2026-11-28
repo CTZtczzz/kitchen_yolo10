@@ -1,0 +1,15 @@
+path: ../dataset
+train: images/train
+val: images/val
+
+names:
+  0: bowl
+  1: plate
+  2: spoon
+  3: mug
+  4: fork
+  5: knife
+  6: pan
+  7: glass
+  8: spatula
+  9: whisk
