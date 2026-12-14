@@ -3,6 +3,7 @@ dataset/
 *.jpg
 *.png
 *.jpeg
+*.csv
 
 # 模型权重
 *.pt
