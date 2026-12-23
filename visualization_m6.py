@@ -69,7 +69,7 @@ def fig2():
     ax.legend(fontsize=7, loc='upper center', bbox_to_anchor=(0.5, 1.16), ncol=3, frameon=False)
     ax.grid(axis='y', linestyle=':', alpha=0.6)
     fig.tight_layout()
-    fig.savefig(f'{OUT}/fig6_2_overall_metrics.png', bbox_inches='tight')
+    fig.savefig(f'{OUT}/fig6_3_overall_metrics.png', bbox_inches='tight')
     plt.close(fig)
 
 
@@ -90,7 +90,7 @@ def fig3():
     ax.axvspan(7.5, 9.5, color='#FFD966', alpha=0.25)
     ax.text(8.5, 0.93, '细长少数类', ha='center', fontsize=7, color='#7F6000')
     fig.tight_layout()
-    fig.savefig(f'{OUT}/fig6_3_per_class_ap.png', bbox_inches='tight')
+    fig.savefig(f'{OUT}/fig6_4_per_class_ap.png', bbox_inches='tight')
     plt.close(fig)
 
 
@@ -113,7 +113,7 @@ def fig4():
     ax.legend(fontsize=8.5, frameon=False, loc='upper right')
     ax.grid(axis='y', linestyle=':', alpha=0.6)
     fig.tight_layout()
-    fig.savefig(f'{OUT}/fig6_4_rare_class.png', bbox_inches='tight')
+    fig.savefig(f'{OUT}/fig6_5_rare_class.png', bbox_inches='tight')
     plt.close(fig)
 
 
@@ -132,7 +132,7 @@ def fig5():
     ax.set_xticklabels(CLASSES, fontsize=7, rotation=32)
     ax.grid(axis='y', linestyle=':', alpha=0.6)
     fig.tight_layout()
-    fig.savefig(f'{OUT}/fig6_5_inst_area.png', bbox_inches='tight')
+    fig.savefig(f'{OUT}/fig6_2_inst_area.png', bbox_inches='tight')
     plt.close(fig)
 
 
