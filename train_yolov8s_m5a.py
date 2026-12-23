@@ -1,5 +1,6 @@
 """YOLOv8‑s M5‑A 优化实验：开启cls_pw类别损失加权
 仅改动 cls_pw=True，其余超参与M4调参版本完全保持一致，单变量对照
+epochs=100，close_mosaic=25，即第75轮之后关闭mosaic增强
 """
 import argparse
 import os
@@ -43,7 +44,7 @@ def main():
         cos_lr=True,
         warmup_epochs=3,
         mosaic=1.0,
-        mosaic_stop=75,
+        close_mosaic=25,
         hsv_h=0.015,
         hsv_s=0.7,
         hsv_v=0.4,
